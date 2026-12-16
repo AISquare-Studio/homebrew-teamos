@@ -1,6 +1,6 @@
 cask "team-os" do
-  version "0.5.1"
-  sha256 "9bca676deb87bced6ac4472dc0f13f3d75ca86a3e467392f3714496cc4f7e7c4"
+  version "0.5.2"
+  sha256 "06c2f4b4acf7f820e8c309c25ab128ceea5ea61a43e3d131dd32168e894bb4a4"
 
   url "https://github.com/AISquare-Studio/homebrew-teamos/releases/download/app-v#{version}/Team-OS_#{version}_aarch64.dmg"
   name "TeamSquare"
